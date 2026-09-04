@@ -13,7 +13,7 @@ We release patches for security vulnerabilities in the following versions:
 
 If you discover a security vulnerability, please report it to us. We take all security vulnerabilities seriously and will address them promptly.
 
-- **Email**: security@esmaeilsadeghijob.com
+- **Email**: esmaeilsadeghijob@gmail.com
 - **Twitter**: @esmaeilsadeghijob
 
 Please include as much information as possible to help us understand and resolve the issue quickly.
